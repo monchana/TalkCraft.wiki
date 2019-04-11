@@ -1,3 +1,17 @@
-[draw.io](https://www.draw.io/)의 diagram을 embed
+# Requirement and Specification
+## Revision Bullet List
 
-![example](images/test.png)
+## Abstract
+
+## Customer
+
+## Competitive Landscape
+
+## User Stories
+1.
+ 
+2.
+
+3.
+
+## User Interface
