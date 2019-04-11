@@ -6,8 +6,8 @@
 
 4. export as .png to repo
 
-5. in wiki, embed the png like `![imagename](https://github.com/qgusgh/swpp13/blob/master/images/nospace.png)`
+5. in wiki, embed the png like `![imagename](https://github.com/monchana/OnlineDebate/blob/master/drawio_images/Untitled%20Diagram.png)`
 
 example
 
-![imagename](https://github.com/qgusgh/swpp13/blob/master/images/nospace.png)
+![imagename](https://github.com/monchana/OnlineDebate/blob/master/drawio_images/Untitled%20Diagram.png)
