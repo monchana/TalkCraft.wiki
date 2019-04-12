@@ -1,0 +1,1 @@
+![](https://github.com/monchana/OnlineDebate/blob/master/drawio_images/yesorno_debate_main_detail.png)
