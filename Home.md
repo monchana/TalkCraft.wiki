@@ -3,3 +3,5 @@
 [[Design and Planning]]
 
 [[how to embed draw.io in wiki]]
+
+[['Yes or No' and 'Debate' - main and detail page]]
