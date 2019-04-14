@@ -19,7 +19,7 @@ Acceptance Test:
   Then | start the debate
 Iteration:
 
-2. Story: debate page
+2.Story: debate page
 Feature: write comment for commit
 Actors: captains of the debate
 Scenario: captain writes comment for commit
@@ -30,7 +30,7 @@ Acceptance Test:
   Then | vote for commit starts
 Iteration:
 
-3. Story: debate page
+3.Story: debate page
 Feature: vote for commit
 Actors: captains of the debate
 Scenario: captains vote for commit
@@ -41,7 +41,7 @@ Acceptance Test:
   Then | the comment is on vote for debater
 Iteration:
 
-4. Story: debate page
+4.Story: debate page
 Feature: debater's vote for commit
 Actors: debaters of the debate
 Scenario: debaters vote for commit 
