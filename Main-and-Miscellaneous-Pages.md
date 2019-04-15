@@ -1,0 +1,1 @@
+![imagename](https://github.com/monchana/OnlineDebate/blob/master/drawio_images/MainPage.png)
