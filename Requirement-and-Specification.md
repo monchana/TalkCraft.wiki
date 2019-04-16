@@ -168,11 +168,11 @@ Story: Debate result page
 Feature: view history of debate chat room 
 Scenario: see the debate main chatroom 
 Acceptance Test
-*Given: I see two chatrooms on the page and two choose bars 
-*When: I click on one of the chatroom’s choose bar 
-*Then: I should see a list of main debate chatroom, Yes moderator’s chat room, No moderator’s chatroom and observers chatroom
-*When: I click on the debate main chat room
-*Then: I should see the debate main chatroom history 
+* Given: I see two chatrooms on the page and two choose bars 
+* When: I click on one of the chatroom’s choose bar 
+* Then: I should see a list of main debate chatroom, Yes moderator’s chat room, No moderator’s chatroom and observers chatroom
+* When: I click on the debate main chat room
+* Then: I should see the debate main chatroom history 
 
 Iteration:
 
